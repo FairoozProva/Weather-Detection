@@ -13,7 +13,7 @@ The model demonstrates strong convergence with a consistent downward trend in va
 * **Training Accuracy:** ~93%
 * **Validation Accuracy:** 82.14%
 
-## 🛠️ Tech Stack
+## Tech Stack
 * **Framework:** TensorFlow / Keras
 * **Math/Logic:** NumPy, Scikit-learn
 * **Visualization:** Matplotlib, Seaborn
